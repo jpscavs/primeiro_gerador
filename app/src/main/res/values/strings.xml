@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">primeiro_gerador</string>
+    <string name="select_protocol">Selecione o Protocolo</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="channel_1">Canal 1</string>
+    <string name="channel_2">Canal 2</string>
+    <string name="stimulus">Estímulo</string>
+    <string name="frequency">Frequência (Hz)</string>
+    <string name="amplitude">Amplitude (mA)</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="on_off">On / Off</string>
+
+
+    <string-array name="protocol_list">
+        <item>Contínuo</item>
+        <item>Limitado</item>
+        <item>Rampa</item>
+        <item>Limiar de Sensibilidade</item>
+        <item>ERD/ERS</item>
+        <item>Cala Trio</item>
+    </string-array>
+
+    <string-array name="stimulus_list">
+        <item>Senoidal</item>
+        <item>Quadrada</item>
+        <item>Triangular</item>
+    </string-array>
+
+</resources>
